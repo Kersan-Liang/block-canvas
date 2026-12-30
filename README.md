@@ -1,8 +1,8 @@
-![Hardware Canvas — an engineering canvas for AI agents](banner.png)
+![BlockCanvas — an engineering canvas for AI agents](banner.png)
 
-**English** · [简体中文](README.zh-CN.md) · [Share feedback](https://github.com/Kersan-Liang/hardware-canvas/issues)
+**English** · [简体中文](README.zh-CN.md) · [Share feedback](https://github.com/Kersan-Liang/BlockCanvas/issues)
 
-Hardware Canvas brings requirements, circuit schematics, and 3D models together on an infinite canvas. Start with a prompt for your AI agent, then keep each design decision next to the parts and drawings it affects.
+BlockCanvas brings requirements, circuit schematics, and 3D models together on an infinite canvas. Start with a prompt for your AI agent, then keep each design decision next to the parts and drawings it affects.
 
 > **Project preview** — This repository contains screenshots and documentation. The source code has not been published yet.
 
@@ -42,4 +42,4 @@ Explore a rail-mounted robot arm on one canvas and in three focused views. These
 
 ## What would you build?
 
-[Open an issue](https://github.com/Kersan-Liang/hardware-canvas/issues/new) with a hardware task you want to try. Include the starting prompt and the first decision you would want the agent to check with you.
+[Open an issue](https://github.com/Kersan-Liang/BlockCanvas/issues/new) with a hardware task you want to try. Include the starting prompt and the first decision you would want the agent to check with you.
